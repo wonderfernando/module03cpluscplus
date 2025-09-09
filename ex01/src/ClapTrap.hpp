@@ -16,7 +16,7 @@ class ClapTrap {
         int getEnergyPoints() const;
         int getAttackDamage() const;
 
-    private:
+    protected: 
         std::string name;
         unsigned int hit_points;
         unsigned int energy_points;

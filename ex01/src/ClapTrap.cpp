@@ -2,7 +2,7 @@
 
 
 ClapTrap::ClapTrap() {
-    std::cout << "Default constructor called" << std::endl; 
+    std::cout << "ClapTrap Default constructor called" << std::endl; 
 }
 
 ClapTrap::ClapTrap(std::string nm) : name(nm), hit_points(10), energy_points(10), attack_damage(0) {
@@ -46,7 +46,7 @@ void ClapTrap::beRepaired(unsigned int amount)
     }
     std::cout << "ClapTrap " << name << " repairs itself, recovering " << amount << " hit points!" << std::endl;
     hit_points+=amount;
-}
+} 
 
 ClapTrap::ClapTrap(const ClapTrap &other){
     std::cout << "Copy constructor called" << std::endl; 

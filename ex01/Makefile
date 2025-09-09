@@ -1,6 +1,6 @@
-NAME=claptrap
-OBJS=src/main.o src/ClapTrap.o
-INCLUDE=src/ClapTrap.hpp
+NAME=scavtrap
+OBJS=src/main.o src/ClapTrap.o src/ScavTrap.o 
+INCLUDE=src/ClapTrap.hpp src/ScavTrap.hpp
 CXX= c++
 CFLAGS=-Wall -Wextra -Werror -std=c++98 
 GREEN = \033[32m
@@ -9,7 +9,7 @@ RESET = \033[0m
 RED = \033[31m
 
 all: $(NAME) 
-	@echo Execute o Programa: ./claptrap
+	@echo Execute o Programa: ./scavtrap
 
 $(NAME): $(OBJS)
 	@$(CXX) $(CFLAGS) $(OBJS) -o $(NAME) 
